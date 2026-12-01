@@ -11,7 +11,7 @@
 </p>
 
 This repository collects daily updated papers on Event Camera from [arXiv](https://arxiv.org/).
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -23,6 +23,16 @@ This repository collects daily updated papers on Event Camera from [arXiv](https
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry**|Wanqi Yuan et.al.|[2611.41686](http://arxiv.org/abs/2611.41686)|null|
+|**2026-11-29**|**Monitoring a Liquid Gallium-Indium Jet Flow Using an Event Camera**|Raz-li Tamir et.al.|[2611.40085](http://arxiv.org/abs/2611.40085)|null|
+|**2026-11-26**|**EIPNet: Leveraging Inertial Measurements for Event-based 6-DoF Camera Relocalization**|Ahmed Tabia et.al.|[2611.38076](http://arxiv.org/abs/2611.38076)|null|
+|**2026-11-24**|**Compact SSM Hidden States for Accurate and Efficient Event-Based Vision**|Nikola Zubić et.al.|[2611.38034](http://arxiv.org/abs/2611.38034)|null|
+|**2026-11-27**|**The Role of Recurrent Memory in Event-Based Vision**|Xiao Xiang et.al.|[2611.37880](http://arxiv.org/abs/2611.37880)|null|
+|**2026-11-27**|**Error-Characteristic Analysis and Context-Aware Demodulation for Event-Camera-Based VLC**|Ryota Soga et.al.|[2611.37350](http://arxiv.org/abs/2611.37350)|null|
+|**2026-11-27**|**Events as Roots: Error-Controlled Continuous-Time Event Simulation in Gaussian Driving Scenes**|Siying Li et.al.|[2611.37103](http://arxiv.org/abs/2611.37103)|null|
+|**2026-11-27**|**Leveraging Event Cameras for Robust Exposure Correction: A New Real-world Dataset and Method**|Siru Zhang et.al.|[2611.36875](http://arxiv.org/abs/2611.36875)|null|
+|**2026-11-27**|**UltimateFlow: Frame-Guided Event Optical Flow with Depth Foundation Priors**|Chahat Deep Singh et.al.|[2611.36861](http://arxiv.org/abs/2611.36861)|null|
+|**2026-11-26**|**Two-Axis Event Dataset Distillation with Maturity-Decoupled Supervision**|Mingzhuo Li et.al.|[2611.35662](http://arxiv.org/abs/2611.35662)|null|
 |**2026-11-24**|**EventDiffusion: Learning Native Event Stream Distribution from Videos**|Karthik Sundar Senthilkumar et.al.|[2611.33096](http://arxiv.org/abs/2611.33096)|null|
 |**2026-11-24**|**E-MAPS: Event-Based Promptable Video Segmentation with Memory-as-Prompt**|Adonay Demewez Gebremedhin et.al.|[2611.33017](http://arxiv.org/abs/2611.33017)|null|
 |**2026-11-24**|**3D Tracking Any Point with Events and Frames**|Roberto Pellerito et.al.|[2611.32883](http://arxiv.org/abs/2611.32883)|null|
@@ -245,7 +255,7 @@ This repository collects daily updated papers on Event Camera from [arXiv](https
 |**2025-12-17**|**Asynchronous Event Stream Noise Filtering for High-frequency Structure Deformation Measurement**|Yifei Bian et.al.|[2512.15055](http://arxiv.org/abs/2512.15055)|null|
 |**2025-12-20**|**TUMTraf EMOT: Event-Based Multi-Object Tracking Dataset and Baseline for Traffic Scenarios**|Mengyu Li et.al.|[2512.14595](http://arxiv.org/abs/2512.14595)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AXYZdong/event-camera-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/AXYZdong/event-camera-arxiv-daily/graphs/contributors
