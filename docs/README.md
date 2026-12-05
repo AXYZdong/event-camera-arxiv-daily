@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center"><br><ins>Reservoir Computing-ARXIV-DAILY</ins><br>Automatically Update Reservoir Computing Papers Daily using Github Actions</h1>
+  <h1 align="center"><br><ins>Event Camera-ARXIV-DAILY</ins><br>Automatically Update Event Camera Papers Daily using Github Actions</h1>
  
 </p>
 
@@ -7,7 +7,7 @@
 
 ##
 
-This repository hosts the source code for rc-arxiv-daily, an useful sripts to fetch arxiv paper daily. 
+This repository hosts the source code for ec-arxiv-daily, an useful sripts to fetch arxiv paper daily. 
 
 ## Overview
 
