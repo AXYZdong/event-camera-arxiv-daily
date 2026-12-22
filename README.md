@@ -11,7 +11,7 @@
 </p>
 
 This repository collects daily updated papers on Event Camera from [arXiv](https://arxiv.org/).
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -23,6 +23,16 @@ This repository collects daily updated papers on Event Camera from [arXiv](https
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-14**|**Person Detection from a GenX320 Event Camera on a Cortex-M7: In-Sensor Processing and Event-Driven Execution**|Pratik Phadte et.al.|[2612.32794](http://arxiv.org/abs/2612.32794)|null|
+|**2026-12-18**|**Dynamic Adverse Weather Video Restoration with Event-Based Disturbance-Aware Mask**|Yuxing Duan et.al.|[2612.30398](http://arxiv.org/abs/2612.30398)|null|
+|**2026-12-16**|**EventReasoner: Event-based Visual Reasoning with Verifiable Rewards**|Yijin Xu et.al.|[2612.26759](http://arxiv.org/abs/2612.26759)|null|
+|**2026-12-16**|**Unrolling the shutter in 3D: Efficient 4D measurements of moving objects with stereo event cameras and structured illumination**|Christoph Freitag et.al.|[2612.26218](http://arxiv.org/abs/2612.26218)|null|
+|**2026-12-16**|**SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception**|Jihed Dachraoui et.al.|[2612.26043](http://arxiv.org/abs/2612.26043)|null|
+|**2026-12-16**|**MITE: Mutual Information Tracking with Event Cameras**|David Dirnfeld et.al.|[2612.25667](http://arxiv.org/abs/2612.25667)|null|
+|**2026-12-15**|**PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids**|Guanxiang Jing et.al.|[2612.23708](http://arxiv.org/abs/2612.23708)|null|
+|**2026-12-14**|**DEMO: Deep patch proposal network and multi-factor optimization for event-inertial odometry**|Fuling Lin et.al.|[2612.22628](http://arxiv.org/abs/2612.22628)|null|
+|**2026-12-14**|**ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection**|Junguang Yao et.al.|[2612.21950](http://arxiv.org/abs/2612.21950)|null|
+|**2026-12-13**|**High-Speed Human Reconstruction with Events and Frames**|Samuel Francis Wallace et.al.|[2612.20969](http://arxiv.org/abs/2612.20969)|null|
 |**2026-11-30**|**No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry**|Wanqi Yuan et.al.|[2611.41686](http://arxiv.org/abs/2611.41686)|null|
 |**2026-11-29**|**Monitoring a Liquid Gallium-Indium Jet Flow Using an Event Camera**|Raz-li Tamir et.al.|[2611.40085](http://arxiv.org/abs/2611.40085)|null|
 |**2026-11-26**|**EIPNet: Leveraging Inertial Measurements for Event-based 6-DoF Camera Relocalization**|Ahmed Tabia et.al.|[2611.38076](http://arxiv.org/abs/2611.38076)|null|
@@ -255,7 +265,7 @@ This repository collects daily updated papers on Event Camera from [arXiv](https
 |**2025-12-17**|**Asynchronous Event Stream Noise Filtering for High-frequency Structure Deformation Measurement**|Yifei Bian et.al.|[2512.15055](http://arxiv.org/abs/2512.15055)|null|
 |**2025-12-20**|**TUMTraf EMOT: Event-Based Multi-Object Tracking Dataset and Baseline for Traffic Scenarios**|Mengyu Li et.al.|[2512.14595](http://arxiv.org/abs/2512.14595)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AXYZdong/event-camera-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/AXYZdong/event-camera-arxiv-daily/graphs/contributors
