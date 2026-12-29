@@ -15,11 +15,20 @@ layout: default
 </p>
 
 This repository collects daily updated papers on Event Camera from [arXiv](https://arxiv.org/).
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 ## Event Camera
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**EvRACE-6D: Multi-Object 6D Pose Estimation from Events with Continuous Synthetic Event Video and Canonical-Pixel Decoding**|Paul Julius Kühn et.al.|[2612.43205](http://arxiv.org/abs/2612.43205)|null|
+|**2026-12-26**|**Event-Level Tiny Object Segmentation with History-Guided Local Cue Consolidation**|Zikun Zhou et.al.|[2612.42522](http://arxiv.org/abs/2612.42522)|null|
+|**2026-12-25**|**eStrobe-Stereo: Automated Spatiotemporal Calibration of Stereo Event Cameras Using a Composite Stroboscopic Target**|Changchun Liao et.al.|[2612.41732](http://arxiv.org/abs/2612.41732)|null|
+|**2026-12-23**|**EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection**|Pablo Seijo García et.al.|[2612.38857](http://arxiv.org/abs/2612.38857)|null|
+|**2026-12-22**|**Temporal moments at the SNN-ANN interface: what rate readout loses in event-based vision**|Alfaj Uddin Ahmed et.al.|[2612.37888](http://arxiv.org/abs/2612.37888)|null|
+|**2026-12-22**|**Knowledge Graph-Guided Distillation for Modality-Incomplete RGB-Event Pedestrian Attribute Recognition**|Xiao Wang et.al.|[2612.36812](http://arxiv.org/abs/2612.36812)|null|
+|**2026-12-22**|**Event-CFAR: Background-Adaptive Event Denoising via Constant False Alarm Rate Detection**|Yunze Xiao et.al.|[2612.36695](http://arxiv.org/abs/2612.36695)|null|
+|**2026-12-23**|**Neuro4D: Neuromorphic Event-Guided Feed-Forward Dense 4D Reconstruction from RGB Videos**|Dulanga Weerakoon et.al.|[2612.36604](http://arxiv.org/abs/2612.36604)|null|
+|**2026-12-21**|**ClockRace on NeuroBench and Event Cameras: Race Levels with Learned Lag Clocks**|Tero Keski-Valkama et.al.|[2612.34537](http://arxiv.org/abs/2612.34537)|null|
 |**2026-12-14**|**Person Detection from a GenX320 Event Camera on a Cortex-M7: In-Sensor Processing and Event-Driven Execution**|Pratik Phadte et.al.|[2612.32794](http://arxiv.org/abs/2612.32794)|null|
 |**2026-12-18**|**Dynamic Adverse Weather Video Restoration with Event-Based Disturbance-Aware Mask**|Yuxing Duan et.al.|[2612.30398](http://arxiv.org/abs/2612.30398)|null|
 |**2026-12-16**|**EventReasoner: Event-based Visual Reasoning with Verifiable Rewards**|Yijin Xu et.al.|[2612.26759](http://arxiv.org/abs/2612.26759)|null|
