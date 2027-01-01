@@ -15,11 +15,18 @@ layout: default
 </p>
 
 This repository collects daily updated papers on Event Camera from [arXiv](https://arxiv.org/).
-## Updated on 2026.12.29
+## Updated on 2027.01.01
 ## Event Camera
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**DualRepNet: Exploiting Complementary Evidence for Event-Based Tiny Object Detection**|Jaekyeong Choi et.al.|[2612.50796](http://arxiv.org/abs/2612.50796)|null|
+|**2026-12-31**|**Learning from Events: Class-Incremental Object Detection on NPU-Enabled Microcontrollers**|Julian Moosmann et.al.|[2612.50336](http://arxiv.org/abs/2612.50336)|null|
+|**2026-12-30**|**From Events to Places: Learning to Localize with Events in RGB Maps**|Xingyu Shao et.al.|[2612.47977](http://arxiv.org/abs/2612.47977)|null|
+|**2026-12-30**|**When RGB goes blind: Robust Depth Estimation via Event-LiDAR Fusion**|Wenhua Ding et.al.|[2612.47901](http://arxiv.org/abs/2612.47901)|null|
+|**2026-12-29**|**EvSpeech: Learning to Reconstruct Speech with an Event Camera**|Yianni Karabatis et.al.|[2612.47419](http://arxiv.org/abs/2612.47419)|null|
+|**2026-12-29**|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li et.al.|[2612.46195](http://arxiv.org/abs/2612.46195)|null|
+|**2026-12-29**|**Advection-Consistent Spatiotemporal Modeling for Event-Based Small Object Detection**|Wen Guo et.al.|[2612.46183](http://arxiv.org/abs/2612.46183)|null|
 |**2026-12-23**|**EvRACE-6D: Multi-Object 6D Pose Estimation from Events with Continuous Synthetic Event Video and Canonical-Pixel Decoding**|Paul Julius Kühn et.al.|[2612.43205](http://arxiv.org/abs/2612.43205)|null|
 |**2026-12-26**|**Event-Level Tiny Object Segmentation with History-Guided Local Cue Consolidation**|Zikun Zhou et.al.|[2612.42522](http://arxiv.org/abs/2612.42522)|null|
 |**2026-12-25**|**eStrobe-Stereo: Automated Spatiotemporal Calibration of Stereo Event Cameras Using a Composite Stroboscopic Target**|Changchun Liao et.al.|[2612.41732](http://arxiv.org/abs/2612.41732)|null|
